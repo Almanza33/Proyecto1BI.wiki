@@ -18,6 +18,11 @@ Descargar el documento **Canvas** aquí:
 | **Líder de datos**      |  Maria Alejandra Londoño           | Gestión de datos y asignación de tareas sobre datos.        | Modelo Random Forest                    | 33.3%                         |
 | **Líder de analítica**  | David Almanza         | Gestión de tareas de analítica del grupo.                   | Modelo Tf-IDF          | 33.3%                         |
 
+Razón de los modelos:
+
+1.
+2. 
+3. Se elegio un Random Forest porque es un modelo robusto y versátil que maneja bien datos complejos como los textos transformados en vectores. Al estar basado en múltiples árboles de decisión, reduce el riesgo de sobreajuste y suele ofrecer un buen equilibrio entre precisión y capacidad de generalización. Además, funciona bien incluso con datos desbalanceados o con ruido, y permite interpretar qué variables, en este caso palabras, son más importantes para la clasificación.
 
 En total el proyecto tardo unas 29 horas, dividadas entre todos.
 
