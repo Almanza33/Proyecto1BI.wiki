@@ -84,7 +84,7 @@ A partir de estos resultados, la organización puede plantear estrategias concre
 
 ***El archivo con las predicciones realizadas***
 
-[nuevos datos con label]()
+[nuevos datos con label](https://github.com/Almanza33/Proyecto1BI/blob/main/Datos_proyecto_con_predicciones.xlsx)
 
 ***Video***
 
