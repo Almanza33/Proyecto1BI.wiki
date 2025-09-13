@@ -55,6 +55,16 @@ Los principales retos que enfrentamos como equipo fueron la gestión de dependen
 | **Trabajo en equipo** | Reforzar la comunicación y asignación de responsabilidades para evitar redundancias en la depuración y optimización. |
 | **Automatización de pruebas** | Diseñar scripts de verificación que comprueben la instalación de dependencias y la correcta importación de librerías antes de ejecutar el pipeline. |
 
+## Descripción de los resultados obtenidos:
+
+La aplicación de los modelos de clasificación permitió identificar con mayor claridad las palabras más representativas asociadas a cada uno de los Objetivos de Desarrollo Sostenible (ODS). Esto significa que, a partir de las opiniones expresadas por las personas, es posible reconocer qué términos están más vinculados con cada objetivo, lo que aporta valor en la interpretación de tendencias y en la comprensión de las percepciones sociales. Por ejemplo, el modelo mostró que ciertas palabras clave como pobreza, salud, educación, etc tienen un peso mayor en la clasificación, permitiendo diferenciar con precisión los temas relacionados con hambre zero, salud y bienestar e igualdad de genero.
+
+En cuanto a desempeño, los modelos presentaron resultados destacados: el Naive Bayes inicial alcanzó un 90% de acierto, el modelo mejorado con TF-IDF y reducción de dimensionalidad logró un 94%, y finalmente el Random Forest obtuvo un 95%. Para la UNFPA, contar con esta herramienta significa disponer de un sistema confiable para analizar grandes volúmenes de opiniones ciudadanas y vincularlas directamente con los ODS. Esto puede ser clave para la toma de decisiones y la evaluación de políticas públicas, al detectar qué objetivos generan mayor preocupación, cómo se expresan las comunidades frente a ellos, y dónde pueden concentrarse esfuerzos para avanzar en la Agenda 2030. Esto abre la puerta a un análisis más cercano de la realidad, donde las voces de las personas se convierten en insumos valiosos para orientar las acciones globales y locales.
+
+Con este enfoque, la UNFPA puede no solo medir la frecuencia de menciones a ciertos ODS, sino también captar matices en las opiniones, lo que facilita priorizar intervenciones. Por ejemplo, si en un país o región las palabras más destacadas se relacionan con educación y empleo, se pueden enfocar recursos y programas hacia estos ámbitos. Asimismo, este tipo de análisis apoya la evaluación de políticas públicas, ya que permite medir el impacto de iniciativas a través de cómo cambia el discurso de las comunidades con el tiempo. En conjunto, el uso de modelos como Naive Bayes y Random Forest se convierte en un aliado para fortalecer la toma de decisiones, asegurar que las estrategias estén alineadas con las necesidades reales de las personas y avanzar de forma más efectiva hacia el cumplimiento de la Agenda 2030.
+
+
+
 
 ***El archivo con las predicciones realizadas***
 
