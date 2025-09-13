@@ -36,8 +36,8 @@ Usamos una vez más un clasificador Gaussian Naive Bayes, pero en esta ocasión 
 - var_smoothing: Suavizado para NB
 
 ### 3. Modelo Random Forest
-Se elegio un Random Forest porque es un modelo robusto y versátil que maneja bien datos complejos como los textos transformados en vectores. Al estar basado en múltiples árboles de decisión, reduce el riesgo de sobreajuste y suele ofrecer un buen equilibrio entre precisión y capacidad de generalización. Además, funciona bien incluso con datos desbalanceados o con ruido, y permite interpretar qué variables, en este caso palabras, son más importantes para la clasificación.
 
+Se eligió el modelo de Random Forest donde una vez vectorizados los textos, entrenamos un Random Forest Classifier, un modelo basado en el ensamble de múltiples árboles de decisión. Este enfoque es especialmente útil porque reduce el riesgo de sobreajuste al combinar la votación de muchos árboles, mejorando la capacidad de generalización. Adicionalmente, abordamos el problema de clases desbalanceadas aplicando Random Oversampling, asegurando que el modelo aprenda de manera equitativa de todas las clases. Finalmente, evaluamos el desempeño tanto en entrenamiento como en prueba mediante métricas como accuracy, reporte de clasificación y matrices de confusión, y complementamos el análisis observando las palabras más importantes según el modelo, lo cual aporta interpretabilidad al resultado.
 ## Sobre el Proyecto
 
 En total el proyecto tardo unas 20 horas, dividadas entre todos.
