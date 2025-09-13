@@ -38,7 +38,9 @@ Usamos una vez más un clasificador Gaussian Naive Bayes, pero en esta ocasión 
 ### 3. Modelo Random Forest
 Se elegio un Random Forest porque es un modelo robusto y versátil que maneja bien datos complejos como los textos transformados en vectores. Al estar basado en múltiples árboles de decisión, reduce el riesgo de sobreajuste y suele ofrecer un buen equilibrio entre precisión y capacidad de generalización. Además, funciona bien incluso con datos desbalanceados o con ruido, y permite interpretar qué variables, en este caso palabras, son más importantes para la clasificación.
 
-En total el proyecto tardo unas 29 horas, dividadas entre todos.
+## Sobre el Proyecto
+
+En total el proyecto tardo unas 20 horas, dividadas entre todos.
 
 Los principales retos que enfrentamos como equipo fueron la gestión de dependencias en Python, en particular los conflictos de versiones entre bibliotecas y la falta de compatibilidad de algunas con Python 3.13, lo que generó varios errores de importación. Otro desafío fue optimizar los parámetros del modelo sin complicar demasiado el proceso, ya que inicialmente intentamos usar librerías como skopt y ydata-profiling que no funcionaban en nuestro entorno. Para resolverlo, instalamos y reemplazamos paquetes problemáticos, corregimos importaciones faltantes (como openpyxl e imbalanced-learn) y reiniciamos el entorno para evitar inconsistencias. En este proceso utilizamos ChatGPT tanto para diagnosticar los errores y recibir alternativas compatibles, como para guiarnos en mejores prácticas de ajuste de modelos y mejorar la redacción del Canvas.
 
