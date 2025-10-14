@@ -161,3 +161,59 @@ Por ejemplo, un usuario que predice si una noticia es falsa podría no saber có
 <!--EndFragment-->
 </body>
 </html>
+
+# Identificación del usuario / rol
+
+El **usuario principal** de esta aplicación es un **analista de datos o gestor de proyectos sostenibles** encargado de clasificar iniciativas, reportes o textos según los **Objetivos de Desarrollo Sostenible (ODS)** de la ONU.  
+Este rol necesita procesar grandes volúmenes de texto para identificar automáticamente a qué ODS pertenece cada documento, optimizando tiempo y recursos.
+
+---
+
+# Importancia de la aplicación para ese rol
+
+La aplicación es esencial porque **automatiza la clasificación de textos** según los ODS, una tarea que antes requería interpretación humana.  
+Con la API, el analista puede:
+
+- Enviar textos al endpoint `POST /predict` y obtener las etiquetas ODS de manera inmediata.  
+- Reentrenar el modelo con nuevos datos mediante `POST /retrain`, adaptando el sistema a cambios en el tipo de información procesada.
+
+Esto **acelera la toma de decisiones** y **mantiene actualizado el modelo** de clasificación sin depender de procesos manuales o externos.
+
+---
+
+# Conexión con el proceso de negocio
+
+La aplicación se integra dentro del proceso de **gestión y evaluación de proyectos sostenibles**.  
+Su función es **automatizar el análisis semántico de textos** para asignar prioridades, medir impacto y generar reportes vinculados a los ODS.  
+
+Por ejemplo, una organización que evalúa programas sociales puede usar la API para **detectar automáticamente proyectos asociados al ODS 4 (Educación de calidad)** o **ODS 7 (Energía asequible y no contaminante)**.
+
+---
+
+# Utilidad
+
+La aplicación permite **clasificar textos de manera automática y precisa**, aportando:
+
+- Reducción significativa en el tiempo de análisis documental.  
+- Mayor coherencia en la clasificación de los ODS.  
+- Escalabilidad para procesar miles de textos.  
+- Integración sencilla con otros sistemas gracias a su arquitectura **Flask + REST API**.
+
+---
+
+# Riesgos
+
+- Errores de clasificación si el modelo se entrena con datos poco representativos o desactualizados.  
+- Falla en el modelo cargado (`modelo is None`) que impediría procesar predicciones.  
+- Falta de seguridad si los endpoints no cuentan con autenticación o control de acceso.  
+- Sobrecarga del sistema durante reentrenamientos extensivos sin control de recursos.  
+
+---
+
+# Beneficios
+
+- **Eficiencia:** procesamiento rápido y automatizado de textos.  
+- **Escalabilidad:** capaz de manejar grandes volúmenes de datos.  
+- **Aprendizaje continuo:** posibilidad de reentrenar el modelo con nuevos datos (`/retrain`).  
+- **Integrabilidad:** conexión directa con dashboards o sistemas de monitoreo de impacto social.  
+- **Trazabilidad:** métricas de rendimiento (precisión, recall, f1-score) que permiten auditar el desempeño del modelo.  
