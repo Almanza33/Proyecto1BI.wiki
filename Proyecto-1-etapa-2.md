@@ -98,6 +98,40 @@ Por ejemplo, un usuario que predice si una noticia es falsa podría no saber có
 <p data-start="6098" data-end="6273">Dificultades con la implementación de la API, lo cual alargó el proceso de automatización del modelo. Se resolvió consultando el Padlet de clase y pidiendo ayuda a compañeros.</p>
 </li>
 </ul>
+
+# Resultados
+### Reporte de clasificación en conjunto de Test, modelo reentrenado
+```
+Reporte de clasificacion (Test):
+              precision    recall  f1-score   support
+
+           1       0.87      0.88      0.88       125
+           3       0.88      0.92      0.90       186
+           4       0.98      0.93      0.95       214
+
+    accuracy                           0.92       525
+   macro avg       0.91      0.91      0.91       525
+weighted avg       0.92      0.92      0.92       525
+```
+### Reporte de clasificación en conjunto de Test, primer modelo
+```
+ Reporte de clasificacion (Test):
+              precision    recall  f1-score   support
+
+           1       0.87      0.87      0.87       125
+           3       0.89      0.91      0.90       186
+           4       0.96      0.93      0.95       214
+
+    accuracy                           0.91       525
+   macro avg       0.91      0.91      0.91       525
+weighted avg       0.91      0.91      0.91       525
+```
+
+
+Si bien encontramos una mejora en el rendimiento del modelo reentrenado con nuevos datos, notamos que la diferencia no es muy grande. El macro avg de f1-score en test, la métrica que usamos en la primera parte del proyecto para comparar modelos, se mantuvo constante con un valor de 0.91. Notamos que el modelo reentrenado comete un error menos para las clases ODS 1 y 3. 
+
+No es un cambio muy grande, pero esto es esperado. Desde nuestra primera implementación del modelo, en la primera parte del proyecto, eramos consientes del gran desbalance entre clases. Por tal razón en nuestra etapa de preprocesamiento de datos realizamos un oversampling en los datos desbalanceados, y la partición entre train y test se realizó con ayuda de una estratificación en y. Con esto en mente, ya habíamos lidiado de manera exitosa con el desequilibrio entre clases desde la primera entrega del proyecto.
+
 <!--EndFragment-->
 </body>
 </html>
