@@ -59,12 +59,15 @@ Por ejemplo, un usuario que predice si una noticia es falsa podría no saber có
 <hr data-start="4758" data-end="4761">
 <h2 data-start="4763" data-end="4787"><strong data-start="4766" data-end="4787">Trabajo en equipo</strong></h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Rol | Nombre | Responsabilidades | Porcentaje de contribución |
--- | -- | -- | -- |
-Líder de proyecto | David Almanza | Gestión del proceso del proyecto. | 25% |
-Ingeniero de datos | David Almanza | Velar por la calidad del proceso de automatización del modelo. | 25% |
-Ingeniera de software (diseño de la aplicación y resultados) | María Alejandra Londoño | Liderar el diseño de la aplicación y el video. | 25% |
-Ingeniera de software (desarrollo de la aplicación final) | María Alejandra Londoño | Gestionar la construcción de la aplicación. | 25% |
+
+
+| Rol | Nombre | Responsabilidades | Porcentaje de contribución |
+| -- | -- | -- | -- |
+| Líder de proyecto | David Almanza | Gestión del proceso del proyecto. | 25% |
+| Ingeniero de datos | David Almanza | Velar por la calidad del proceso de automatización del modelo. | 25% |
+| Ingeniera de software (diseño de la aplicación y resultados) | María Alejandra Londoño | Liderar el diseño de la aplicación y el video. | 25% |
+| Ingeniera de software (desarrollo de la aplicación final) | María Alejandra Londoño | Gestionar la construcción de la aplicación. | 25% |
+
 
 </div></div>
 <p data-start="5448" data-end="5535">En total, el proyecto tomó <strong data-start="5475" data-end="5487">21 horas</strong>, divididas entre las dos integrantes del grupo:</p>
