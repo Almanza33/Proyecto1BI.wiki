@@ -64,9 +64,9 @@ Por ejemplo, un usuario que predice si una noticia es falsa podría no saber có
 | Rol | Nombre | Responsabilidades | Porcentaje de contribución |
 | -- | -- | -- | -- |
 | Líder de proyecto | David Almanza | Gestión del proceso del proyecto. | 25% |
-| Ingeniero de datos | David Almanza | Velar por la calidad del proceso de automatización del modelo. | 25% |
+| Ingeniero de datos | David Almanza | Velar por la calidad del proceso de automatización del modelo, desarrollo backend (API). Reentrenamiento del modelo de la etapa 1. | 25% |
 | Ingeniera de software (diseño de la aplicación y resultados) | María Alejandra Londoño | Liderar el diseño de la aplicación y el video. | 25% |
-| Ingeniera de software (desarrollo de la aplicación final) | María Alejandra Londoño | Gestionar la construcción de la aplicación. | 25% |
+| Ingeniera de software (desarrollo de la aplicación final) | María Alejandra Londoño | Gestionar la construcción de la aplicación, frontend. | 25% |
 
 
 </div></div>
