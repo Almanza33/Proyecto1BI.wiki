@@ -20,6 +20,65 @@ Evaluamos los siguientes hiperparámetros:</p>
 <p data-start="1576" data-end="1612"><code data-start="1576" data-end="1591">var_smoothing</code>: Suavizado para NB</p>
 </li>
 </ul>
+
+# Reentrenamiento 
+
+Comenzaremos hablando de los tipos de entrenamiento identificados:
+
+### Reentrenamiento acumulado:
+Consiste en volver a entrenar el modelo utilizando tanto los datos antiguos como los nuevos. De esta manera, el modelo conserva la información previa y la combina con la recién incorporada.
+
+- Ventaja: Permite una actualización completa del modelo, integrando todo el conocimiento anterior.
+
+- Desventaja: Puede requerir una alta carga computacional debido al uso simultáneo de grandes volúmenes de datos.
+
+### Reentrenamiento incremental:
+En este enfoque, el modelo se ajusta incorporando gradualmente los nuevos datos sin eliminar lo aprendido previamente.
+
+- Ventaja: Consume menos recursos computacionales.
+
+- Desventaja: Existe el riesgo de que el modelo se sesgue si los nuevos datos no son lo suficientemente representativos.
+
+### Reentrenamiento desde cero:
+Implica crear un modelo completamente nuevo, entrenándolo desde el principio con datos tanto antiguos como recientes, sin depender del modelo anterior.
+
+- Ventaja: Asegura una actualización total del modelo
+- Desventaja: Puede ser un proceso costoso en términos de tiempo y recursos computacionales.
+
+# Resultados
+### Reporte de clasificación en conjunto de Test, modelo reentrenado
+```
+Reporte de clasificacion (Test):
+              precision    recall  f1-score   support
+
+           1       0.87      0.88      0.88       125
+           3       0.88      0.92      0.90       186
+           4       0.98      0.93      0.95       214
+
+    accuracy                           0.92       525
+   macro avg       0.91      0.91      0.91       525
+weighted avg       0.92      0.92      0.92       525
+```
+### Reporte de clasificación en conjunto de Test, primer modelo
+```
+ Reporte de clasificacion (Test):
+              precision    recall  f1-score   support
+
+           1       0.87      0.87      0.87       125
+           3       0.89      0.91      0.90       186
+           4       0.96      0.93      0.95       214
+
+    accuracy                           0.91       525
+   macro avg       0.91      0.91      0.91       525
+weighted avg       0.91      0.91      0.91       525
+```
+
+
+Si bien encontramos una mejora en el rendimiento del modelo reentrenado con nuevos datos, notamos que la diferencia no es muy grande. El macro avg de f1-score en test, la métrica que usamos en la primera parte del proyecto para comparar modelos, se mantuvo constante con un valor de 0.91. Notamos que el modelo reentrenado comete un error menos para las clases ODS 1 y 3. 
+
+No es un cambio muy grande, pero esto es esperado. Desde nuestra primera implementación del modelo, en la primera parte del proyecto, eramos consientes del gran desbalance entre clases. Por tal razón en nuestra etapa de preprocesamiento de datos realizamos un oversampling en los datos desbalanceados, y la partición entre train y test se realizó con ayuda de una estratificación en y. Con esto en mente, ya habíamos lidiado de manera exitosa con el desequilibrio entre clases desde la primera entrega del proyecto.
+
+
 <hr data-start="1614" data-end="1617">
 <h2 data-start="1619" data-end="1649"><strong data-start="1622" data-end="1649">Acceso por medio de API</strong></h2>
 <p data-start="1651" data-end="1732">Una <strong data-start="1655" data-end="1667">API REST</strong> con <strong data-start="1672" data-end="1681">Flask</strong>, en la que se realizaron los siguientes endpoints:</p>
@@ -98,39 +157,6 @@ Por ejemplo, un usuario que predice si una noticia es falsa podría no saber có
 <p data-start="6098" data-end="6273">Dificultades con la implementación de la API, lo cual alargó el proceso de automatización del modelo. Se resolvió consultando el Padlet de clase y pidiendo ayuda a compañeros.</p>
 </li>
 </ul>
-
-# Resultados
-### Reporte de clasificación en conjunto de Test, modelo reentrenado
-```
-Reporte de clasificacion (Test):
-              precision    recall  f1-score   support
-
-           1       0.87      0.88      0.88       125
-           3       0.88      0.92      0.90       186
-           4       0.98      0.93      0.95       214
-
-    accuracy                           0.92       525
-   macro avg       0.91      0.91      0.91       525
-weighted avg       0.92      0.92      0.92       525
-```
-### Reporte de clasificación en conjunto de Test, primer modelo
-```
- Reporte de clasificacion (Test):
-              precision    recall  f1-score   support
-
-           1       0.87      0.87      0.87       125
-           3       0.89      0.91      0.90       186
-           4       0.96      0.93      0.95       214
-
-    accuracy                           0.91       525
-   macro avg       0.91      0.91      0.91       525
-weighted avg       0.91      0.91      0.91       525
-```
-
-
-Si bien encontramos una mejora en el rendimiento del modelo reentrenado con nuevos datos, notamos que la diferencia no es muy grande. El macro avg de f1-score en test, la métrica que usamos en la primera parte del proyecto para comparar modelos, se mantuvo constante con un valor de 0.91. Notamos que el modelo reentrenado comete un error menos para las clases ODS 1 y 3. 
-
-No es un cambio muy grande, pero esto es esperado. Desde nuestra primera implementación del modelo, en la primera parte del proyecto, eramos consientes del gran desbalance entre clases. Por tal razón en nuestra etapa de preprocesamiento de datos realizamos un oversampling en los datos desbalanceados, y la partición entre train y test se realizó con ayuda de una estratificación en y. Con esto en mente, ya habíamos lidiado de manera exitosa con el desequilibrio entre clases desde la primera entrega del proyecto.
 
 <!--EndFragment-->
 </body>
